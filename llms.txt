@@ -6,6 +6,7 @@
 
 - [Ana sayfa](https://katkatzengin.com/): oyunun özellikleri, ülkeler, ekran görüntüleri, sık sorulanlar
 - [Kılavuz](https://katkatzengin.com/kilavuz.html): nasıl oynanır, taktikler
+- [Ayrıntılı bilgi kartı](https://katkatzengin.com/llms-full.txt): oyunun tüm özellikleri, sayılar ve sık sorulan sorular
 - [Destek](https://katkatzengin.com/destek.html): iletişim destek@katkatzengin.com
 - [İşbirliği ve reklam](https://katkatzengin.com/isbirligi.html): marka, sponsorluk ve basın isbirligi@katkatzengin.com
 - [Gizlilik](https://katkatzengin.com/gizlilik.html)
@@ -17,3 +18,5 @@
 - [Arsa alırken nelere dikkat edilir? 9 madde](https://katkatzengin.com/arsa-alirken-dikkat.html): Arsa almadan önce kontrol edilecek 9 madde: imar durumu, emsal (KAKS) ve TAKS hesabı, tapu kayıtları, yol cephesi, zemin, altyapı ve masraflar.
 - [Kentsel dönüşüm ve kat karşılığı inşaat nasıl işler?](https://katkatzengin.com/kentsel-donusum-kat-karsiligi.html): Kat karşılığı inşaat nedir, sözleşmede neler olmalı, kentsel dönüşümde karar nasıl alınır? Arsa sahibi ve müteahhit için sade anlatım.
 - [Müteahhit nasıl olunur? Yetki belgesinden ilk projeye](https://katkatzengin.com/muteahhit-nasil-olunur.html): Yapı müteahhidi olmak için şirket kurulumu, yapı müteahhitliği yetki belgesi, grup sistemi, iş deneyimi ve ilk projede dikkat edilecekler.
+- [Emlak oyunu: daire al, kirala, sat ve gayrimenkul zengini ol](https://katkatzengin.com/emlak-oyunu.html): Türkçe emlak ve gayrimenkul oyunu arıyorsan: Kat Kat Zengin’de arsa al, daire yap, fiyatını belirle, sat ya da kiraya ver. iPhone, iPad ve Android, ücretsiz.
+- [Şirket kurma oyunu: konteyner ofisten şirket kulesine](https://katkatzengin.com/sirket-kurma-oyunu.html): Kendi şirketini kurup büyüttüğün Türkçe iş oyunu: ekip kur, personel tut, kredi al, tesis yap, borsada yatırım yap. Kat Kat Zengin ücretsiz.

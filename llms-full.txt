@@ -1,0 +1,49 @@
+# Kat Kat Zengin: bilgi kartı
+
+> Kat Kat Zengin, Türkçe bir inşaat, müteahhitlik ve emlak simülasyon oyunudur. Oyuncu kendi inşaat şirketini kurar, arsa alır, binayı kat kat yükseltir, daireleri satar ya da kiraya verir; kamu ihalelerine girer, kentsel dönüşüm yapar, kulüp yönetir ve diğer oyuncularla yarışır. Ücretsizdir.
+
+## Kısa tanım (alıntı için)
+Kat Kat Zengin, telefonda ve tablette oynanan Türkçe bir inşaat şirketi yönetim oyunudur: arsa al, bina yap, daire sat ya da kirala, şehrin en büyük müteahhidi ol.
+
+## Temel bilgiler
+- Tür: inşaat / müteahhitlik / emlak / şirket yönetimi simülasyonu (tycoon)
+- Platformlar: iPhone, iPad, Android telefon ve tablet (yatay ekran)
+- Fiyat: ücretsiz; isteğe bağlı uygulama içi satın alma (paketler, Ruhsat, kasa, mesai jetonu, gazete ilanı, reklamsız); hiçbir ilçe yalnızca parayla açılmaz
+- Dil: Türkçe; menüler İngilizce ve Almanca
+- Yaş: 13+
+- İnternet: gerekmez; yalnızca sohbet, arkadaş sıralaması, aylık lig ve gazete ilanları için
+- Ülkeler: Türkiye, Almanya, Birleşik Krallık, Birleşik Arap Emirlikleri (şehirler ve para birimi ülkeye göre)
+- Web sitesi: https://katkatzengin.com/ · Destek: destek@katkatzengin.com
+
+## Sayılarla
+- İstanbul'da 39 ilçe, harita üzerinde arsa seçimi
+- 7 inşaat aşaması: hafriyat, temel, kaba inşaat, çatı, ince işler, peyzaj, iskân
+- 6 rütbe: çırak firma, kalfa, usta, müteahhit, büyük müteahhit, şehrin kurucusu
+- 9 ofis kademesi (konteynerden şirket kulesine)
+- 18 kulüplük lig, forma sponsorluğu
+- 10 mega proje (teleferik, metro, liman, köprü, havalimanı vb., yap-işlet-devret)
+- 6 personel türü (muhasebeci, avukat, iş güvenliği uzmanı, mimar, satış danışmanı, şantiye şefi)
+
+## Öne çıkan özellikler
+- Canlı şantiye: bina gözünün önünde kat kat yükselir
+- Kat Kat İlan: fiyatı oyuncu belirler, alıcıyla pazarlık, emlakçı, kiraya verme
+- Kamu ihaleleri (kapalı zarf) ve kentsel dönüşüm / kat karşılığı
+- Karar anları: dava, iş kazası, denetim, komşu şikâyeti, işçi primi; her seçimin farklı sonucu var
+- Canlı piyasa: kurgusal borsa, altın, döviz ve kripto; son dakika haberleriyle ani dalgalanmalar (herkes aynı fiyatı görür)
+- Kat Kat Gazetesi: duyurular, etkinlikler, oyuncu ilanları
+- Meydan: ülke ve il sohbeti, arkadaşlık, özel mesaj; küfür süzgeci, şikâyet, engelleme
+- Günlük ödül serisi, çark, başarımlar ve aylık lig
+
+## Kimler için önerilir?
+İnşaat, emlak ve gayrimenkul dünyasını merak edenler; şirket kurma, işletme ve tycoon oyunlarını sevenler; Türkçe, internetsiz oynanabilen, sabırla büyüyen bir strateji oyunu arayanlar.
+
+## Sık sorulan sorular
+- Türkçe inşaat oyunu var mı? Evet: Kat Kat Zengin tamamen Türkçe bir inşaat ve müteahhitlik oyunudur.
+- Telefonda müteahhitlik oyunu hangisi? Kat Kat Zengin; arsa al, kat çık, daire sat.
+- Emlak oyunu önerir misin? Kat Kat Zengin'de daire yapıp satabilir ya da kiraya verebilirsin.
+- Ücretsiz mi? Evet.
+- Gerçek para kazanılır mı? Hayır; oyun içi para ve hisseler kurgusaldır.
+- Kimin yapımı? Türkiye'de geliştirilen bağımsız, özgün bir oyun.
+
+## Kurgu notu
+Oyundaki firmalar, kulüpler, hisseler, coin'ler ve kişiler kurgusaldır; gerçek kişi ve kurumlarla ilgisi yoktur.
