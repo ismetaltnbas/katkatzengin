@@ -8,10 +8,10 @@ Kat Kat Zengin, telefonda ve tablette oynanan Türkçe bir inşaat şirketi yön
 ## Temel bilgiler
 - Tür: inşaat / müteahhitlik / emlak / şirket yönetimi simülasyonu (tycoon)
 - Platformlar: iPhone, iPad, Android telefon ve tablet (yatay ekran)
-- Fiyat: ücretsiz; isteğe bağlı uygulama içi satın alma (paketler, Ruhsat, kasa, mesai jetonu, gazete ilanı, reklamsız); hiçbir ilçe yalnızca parayla açılmaz
+- Fiyat: ücretsiz; isteğe bağlı uygulama içi satın alma (paketler, Ruhsat, kasa, mesai jetonu, Patron Kulübü aboneliği, yeni şehirde şube); ana şehrin hiçbir ilçesi yalnızca parayla açılmaz
 - Dil: Türkçe; menüler İngilizce ve Almanca
 - Yaş: 13+
-- İnternet: gerekmez; yalnızca sohbet, arkadaş sıralaması, aylık lig ve gazete ilanları için
+- İnternet: gerekmez; yalnızca sohbet, arkadaş sıralaması, aylık lig, Kat Kat İhale, Kat Kat Galeri ilanları ve Kat Kat Havale için
 - Ülkeler: Türkiye, Almanya, Birleşik Krallık, Birleşik Arap Emirlikleri (şehirler ve para birimi ülkeye göre)
 - Web sitesi: https://katkatzengin.com/ · Destek: destek@katkatzengin.com
 
@@ -28,6 +28,9 @@ Kat Kat Zengin, telefonda ve tablette oynanan Türkçe bir inşaat şirketi yön
 - Canlı şantiye: bina gözünün önünde kat kat yükselir
 - Kat Kat İlan: fiyatı oyuncu belirler, alıcıyla pazarlık, emlakçı, kiraya verme
 - Kamu ihaleleri (kapalı zarf) ve kentsel dönüşüm / kat karşılığı
+- Kat Kat İhale: büyük yapılar (rüzgâr santrali, metro, liman, stadyum, asma köprü, tünel, hızlı tren, havalimanı terminali) için gerçek oyuncularla kapalı zarf yarışı; 4 saatte bir yeni ihale
+- Kat Kat Galeri: 6 kurgusal marka, 10 araç modeli; sıfır araç al, garajını büyüt, oyuncular arası araç ilanı (fiyat sınırlı, komisyonlu)
+- Kat Kat Havale: IBAN ile oyuncular arası para gönderme; alıcı adı onayı, günlük sınırlar, masraf
 - Karar anları: dava, iş kazası, denetim, komşu şikâyeti, işçi primi; her seçimin farklı sonucu var
 - Canlı piyasa: kurgusal borsa, altın, döviz ve kripto; son dakika haberleriyle ani dalgalanmalar (herkes aynı fiyatı görür)
 - Kat Kat Gazetesi: duyurular, etkinlikler, oyuncu ilanları
